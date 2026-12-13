@@ -1,4 +1,5 @@
-# Anonymous retrieval verification (unauthenticated GitHub API, 2026-12-13)
+# Anonymous retrieval verification (unauthenticated GitHub API, fetched 2026-12-13, delivery day)
+
 ## GET /repos/Michaelyi07/member-space-podcast-player (no credentials, direct connection)
 {
   "id": 1494731240,
@@ -28,15 +29,24 @@
     "site_admin": false
   },
   "html_url": "https://github.com/Michaelyi07/member-space-podcast-player",
-  "description": "delivery #2660 S6-POD-024 mini-program global podcast player service",
+  "description": "Global podcast player service for a member space WeChat mini program",
   "fork": false,
+  "url": "https://api.github.com/repos/Michaelyi07/member-space-podcast-player",
+  "forks_url": "https://api.github.com/repos/Michaelyi07/member-space-podcast-player/forks",
+  "keys_url": "https://api.github.com/repos/Michaelyi07/member-space-podcast-player/keys{/key_id}",
+  "collaborators_url": "https://api.github.com/repos/Michaelyi07/member-space-podcast-player/collaborators{/collaborator}",
+  "teams_url": "https://api.github.com/repos/Michaelyi07/member-space-podcast-player/teams",
+  "hooks_url": "https://api.github.com/repos/Michaelyi07/member-space-podcast-player/hooks",
+  "issue_events_url": "https://api.github.com/repos/Michaelyi07/member-space-podcast-player/issues/events{/number}",
+  "events_url": "https://api.github.com/repos/Michaelyi07/member-space-podcast-player/events",
+  "assignees_url": "https://api.github.com/repos/Michaelyi07/member-space-podcast-player/assignees{/user}",
+  "branches_url": "https://api.github.com/repos/Michaelyi07/member-space-podcast-player/branches{/branch}",
 
 ## GET /repos/.../contents/miniprogram/services/podcast-player.ts (no credentials)
 name: podcast-player.ts
 size: 20224
 path: miniprogram/services/podcast-player.ts
-sha: 402347ac6927f5e59caed55f18a0f499c65d208b
 
-## HEAD commit on main
-sha: 3efa2fcbadd9654968f4a5703cf5b02b80d8e02d
-message: Global podcast player service: background audio encapsulation, playback queue, l
+## GET /repos/.../commits/main (no credentials)
+sha: ccc470590f00abed01560a6277869660972f93e0
+message: Add anonymous retrieval verification evidence
