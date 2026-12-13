@@ -1,0 +1,28 @@
+PASS tests/link-expiry.test.ts (10.82 s)
+PASS tests/external-hosted.test.ts (10.978 s)
+PASS tests/progress-report.test.ts
+PASS tests/api-stubs.test.ts
+PASS tests/app-config.test.ts
+PASS tests/podcast-player.test.ts (11.536 s)
+A worker process has failed to exit gracefully and has been force exited. This is likely caused by tests leaking due to improper teardown. Try running with --detectOpenHandles to find leaks. Active timers can also cause this, ensure that .unref() was called on them.
+-------------------|---------|----------|---------|---------|---------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s   
+-------------------|---------|----------|---------|---------|---------------------
+All files          |   94.69 |    83.33 |   97.36 |   97.95 |                     
+ api.ts            |     100 |    91.66 |     100 |     100 | 93                  
+ podcast-player.ts |   94.23 |    82.05 |   96.92 |   97.75 | 186,311-312,593-594 
+-------------------|---------|----------|---------|---------|---------------------
+
+=============================== Coverage summary ===============================
+Statements   : 94.69% ( 250/264 )
+Branches     : 83.33% ( 75/90 )
+Functions    : 97.36% ( 74/76 )
+Lines        : 97.95% ( 239/244 )
+================================================================================
+
+Test Suites: 6 passed, 6 total
+Tests:       42 passed, 42 total
+Snapshots:   0 total
+Time:        16.244 s
+Ran all test suites.
+JEST_EXIT=0
