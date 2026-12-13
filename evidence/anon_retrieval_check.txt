@@ -1,0 +1,42 @@
+# Anonymous retrieval verification (unauthenticated GitHub API, 2026-12-13)
+## GET /repos/Michaelyi07/member-space-podcast-player (no credentials, direct connection)
+{
+  "id": 1494731240,
+  "node_id": "R_kgDOWRfJ6A",
+  "name": "member-space-podcast-player",
+  "full_name": "Michaelyi07/member-space-podcast-player",
+  "private": false,
+  "owner": {
+    "login": "Michaelyi07",
+    "id": 311946061,
+    "node_id": "U_kgDOEpfrTQ",
+    "avatar_url": "https://avatars.githubusercontent.com/u/311946061?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/Michaelyi07",
+    "html_url": "https://github.com/Michaelyi07",
+    "followers_url": "https://api.github.com/users/Michaelyi07/followers",
+    "following_url": "https://api.github.com/users/Michaelyi07/following{/other_user}",
+    "gists_url": "https://api.github.com/users/Michaelyi07/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/Michaelyi07/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/Michaelyi07/subscriptions",
+    "organizations_url": "https://api.github.com/users/Michaelyi07/orgs",
+    "repos_url": "https://api.github.com/users/Michaelyi07/repos",
+    "events_url": "https://api.github.com/users/Michaelyi07/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/Michaelyi07/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "html_url": "https://github.com/Michaelyi07/member-space-podcast-player",
+  "description": "delivery #2660 S6-POD-024 mini-program global podcast player service",
+  "fork": false,
+
+## GET /repos/.../contents/miniprogram/services/podcast-player.ts (no credentials)
+name: podcast-player.ts
+size: 20224
+path: miniprogram/services/podcast-player.ts
+sha: 402347ac6927f5e59caed55f18a0f499c65d208b
+
+## HEAD commit on main
+sha: 3efa2fcbadd9654968f4a5703cf5b02b80d8e02d
+message: Global podcast player service: background audio encapsulation, playback queue, l
